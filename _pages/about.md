@@ -21,7 +21,7 @@ Areas of expertise:
 
 ---
 ### Tech Stack:
-<div align="center">
+<div align="center" markdown="1">
 
 ![Ansible](https://img.shields.io/badge/-Ansible-4A4E69?style=flat-square&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-8E9AAF?style=flat-square&logo=docker&logoColor=white)
