@@ -1,3 +1,11 @@
+---
+permalink: /
+title: "About"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4C2CF,50:B8A9C9,100:A3B1C6&height=140&section=header&text=Welcome&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" />
 </div>
