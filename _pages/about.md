@@ -31,8 +31,6 @@ Areas of expertise:
 ![Nginx](https://img.shields.io/badge/-Nginx-B8A9C9?style=flat-square&logo=nginx&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-8E9AAF?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Ceph](https://img.shields.io/badge/-Ceph-C9ADA7?style=flat-square&logo=ceph&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-4A4E69?style=flat-square&logo=python&logoColor=white)
-![CI/CD](https://img.shields.io/badge/-CI%2FCD-C9ADA7?style=flat-square&logo=gitlab&logoColor=white)
 
 </div>
 <div align="center">
