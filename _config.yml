@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Puppy"
+#title                    : "Puppy"
 title_separator          : "-"
 name                     : &name "Jiachen Guo"
 description              : &description "Jiachen Guo's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -27,8 +27,8 @@ author:
   name             : "Jiachen Guo"
   pronouns         : # example: "she/her"  
   bio              : "Keep placesure."
-  location         : "Yunnan"
-  employer         : "KMYZ"
+  location         : "Asia"
+  #employer         : ""
   uri              : # URL
   email            : "vispce@gmail.com" 
 
@@ -57,14 +57,14 @@ author:
 
   # Social media
   artstation       : # Username
-  #bluesky          : "upbv.bsky.social" # Replace this with you Bluesky username
+  bluesky          : "upbv.bsky.social" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : # Username
+  instagram        : "upbrz"
   lastfm           : # Username
   linkedin         : # Username
   mastodon         : # URL
